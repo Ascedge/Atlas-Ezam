@@ -1,6 +1,10 @@
 # Supabase local temp/cache
 supabase/.temp/
 
+# Node / build
+node_modules/
+dist/
+
 # OpenClaw / Agent workspace files
 .agents/
 .openclaw/
