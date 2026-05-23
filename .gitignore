@@ -1,0 +1,20 @@
+# Supabase local temp/cache
+supabase/.temp/
+
+# OpenClaw / Agent workspace files
+.agents/
+.openclaw/
+AGENTS.md
+HEARTBEAT.md
+IDENTITY.md
+SOUL.md
+TOOLS.md
+USER.md
+memory/
+sia/
+skills-lock.json
+
+# Project specific (add others as needed)
+Ascedge_field_app/
+achilles/
+edge-os/
